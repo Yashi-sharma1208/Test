@@ -2,19 +2,42 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Embedded Messaging Test Page</title>
+    <title>Embedded Messaging Test</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f7f9fc;
+        }
+
+        .container {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: 600;
+            color: #333;
+        }
+    </style>
 </head>
 <body>
 
-    <h2>Embedded Messaging Test</h2>
-    <p>The Salesforce Embedded Messaging widget should load automatically.</p>
+    <div class="container">
+        <div class="title">Embedded Messaging Test</div>
+    </div>
 
     <!-- Embedded Messaging Initialization Script -->
     <script type="text/javascript">
         function initEmbeddedMessaging() {
             try {
-                embeddedservice_bootstrap.settings.language = 'en_US'; // Example: 'en' or 'en-US'
+                embeddedservice_bootstrap.settings.language = 'en_US';
 
                 embeddedservice_bootstrap.init(
                     '00DS900000DRZFB',
